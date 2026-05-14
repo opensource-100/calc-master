@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.diamondfsd.calc_master",
+    "vendor": "diamondfsd",
+    "versionCode": 1000005,
+    "versionName": "1.0.5",
+    "icon": "$media:app_layered_image",
+    "label": "$string:app_name"
+  }
+}

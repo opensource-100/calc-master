@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "calc_master",
+  "version": "1.0.5",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}

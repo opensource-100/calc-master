@@ -1,0 +1,59 @@
+flutter/ephemeral
+.dart_tool/
+build/
+**/build/
+.DS_Store
+*.crdownload
+.flutter-plugins*
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.worktrees/
+.idea/
+.vscode/
+.dev-memory/
+.stitch/
+.lingma/
+
+tmp/
+test-results/
+flutter_*.log
+*.log
+
+# Local environment and deployment files
+.env
+.env.*
+!.env.example
+!.env.production.example
+deploy-key.pem
+*.pem
+*.p12
+*.p7b
+*.cer
+*.jks
+*.keystore
+*.mobileprovision
+*.profile
+
+# Huawei / AGC local credentials
+huawei-config/
+agconnect-services.json
+**/agconnect-services.json
+agc-apiclient*.json
+**/agc-apiclient*.json
+
+# HarmonyOS local generated files
+ohos/.hvigor/
+ohos/oh_modules/
+ohos/entry/oh_modules/
+ohos/package.json
+ohos/package-lock.json
+ohos/local.properties
+ohos/**/local.properties
+
+# HarmonyOS generated material/cache
+ohos/material/
+
+# Database dumps
+data/db-migration/
